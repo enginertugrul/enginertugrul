@@ -41,7 +41,7 @@
 | Project | Overview | Key Stack |
 | :--- | :--- | :--- |
 | [**iot-sensor-monitor**](https://github.com/enginertugrul/iot-sensor-monitor) | Real-time IoT monitoring platform integrating ESP32/Arduino telemetry with live SSE updates, configurable email alerts, tiered historical storage, and Testcontainers integration tests. | `Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `Docker` |
-| [**implant-tracker**](https://github.com/enginertugrul/implant-tracker) | Cross-platform desktop app for managing dental implant patients and follow-up schedules using layered architecture, custom lightweight DI, HikariCP pooling, and native installers. | `Java 21` `JavaFX 21` `Hibernate 6` `MySQL` `Flyway` `JUnit 5` |
+| [**implant-tracker**](https://github.com/enginertugrul/implant-tracker) | Cross-platform desktop app for managing dental implant patients and follow-up schedules using layered architecture, custom lightweight DI, HikariCP pooling, and native installers. [**Download the latest release**](https://github.com/enginertugrul/implant-tracker/releases/latest) | `Java 21` `JavaFX 21` `Hibernate 6` `MySQL` `Flyway` `JUnit 5` |
 
 ---
 
